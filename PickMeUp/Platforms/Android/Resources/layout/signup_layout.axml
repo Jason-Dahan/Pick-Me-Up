@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+	<LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+		<!-- Logo -->
+		<ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/app_logo"
+            android:layout_marginBottom="32dp"
+            android:scaleType="fitCenter" />
+
+		<!-- Full Name -->
+		<EditText
+            android:id="@+id/fullNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text" />
+
+		<!-- Phone Number -->
+		<EditText
+            android:id="@+id/phoneInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text" />
+
+		<!-- ID Number -->
+		<EditText
+            android:id="@+id/idNumberInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID Number"
+            android:inputType="number"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text" />
+
+		<!-- Password -->
+		<EditText
+            android:id="@+id/passwordInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text" />
+
+		<!-- Confirm Password -->
+		<EditText
+            android:id="@+id/confirmPasswordInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:layout_marginBottom="24dp"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text" />
+
+		<!-- ID Scanner Button -->
+		<Button
+            android:id="@+id/idScanButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📷 Scan ID"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp" />
+
+		<!-- Driver's License Scanner Button (Optional) -->
+		<Button
+            android:id="@+id/licenseScanButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📷 Scan Driver's License (Optional)"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="24dp" />
+
+
+		<!-- Profile Picture Section (Optional) -->
+		<ImageView
+			android:id="@+id/profileImage"
+			android:layout_width="120dp"
+			android:layout_height="120dp"
+			android:layout_gravity="center_horizontal"
+			android:layout_marginBottom="12dp"
+			android:src="@android:drawable/ic_menu_camera"
+			android:scaleType="centerCrop"
+			android:background="#E0E0E0"
+			android:contentDescription="Profile picture preview" />
+
+		<Button
+			android:id="@+id/uploadPhotoButton"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="Upload Photo"
+			android:layout_gravity="center_horizontal"
+			android:backgroundTint="#043554"
+			android:textColor="@android:color/white"
+			android:layout_marginBottom="20dp" />
+
+		<!-- Sign Up Button -->
+		<Button
+            android:id="@+id/signupButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:backgroundTint="#043554"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp" />
+
+		<!-- Back to Login -->
+		<Button
+            android:id="@+id/backToLoginButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Login"
+            android:backgroundTint="#043554"
+            android:textColor="@android:color/white" />
+
+	</LinearLayout>
+</ScrollView>

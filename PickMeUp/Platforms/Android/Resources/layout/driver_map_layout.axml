@@ -1,0 +1,111 @@
+﻿<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+	<!-- MAIN CONTENT -->
+	<RelativeLayout
+        android:id="@+id/navigationlayout_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+		<!-- Map -->
+		<com.google.android.gms.maps.MapView
+            android:id="@+id/mapView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+		<!-- Maneuver bar -->
+		<LinearLayout
+            android:id="@+id/nextManeuverBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#CC000000"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:layout_alignParentTop="true"
+            android:gravity="center_vertical">
+
+			<TextView
+                android:id="@+id/maneuverText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Next maneuver"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+		</LinearLayout>
+
+		<!-- ETA Display -->
+		<TextView
+            android:id="@+id/etaTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ETA: --"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:background="#80000000"
+            android:padding="12dp"
+            android:layout_alignParentBottom="true"
+            android:gravity="center" />
+
+		<!-- Column of buttons (bottom-left above ETA) -->
+		<LinearLayout
+            android:id="@+id/buttonColumn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="16dp"
+            android:layout_marginBottom="80dp">
+
+			<!-- Help Button -->
+			<Button
+                android:id="@+id/helpButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="SOS"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="#FF0000"
+                android:textColor="@android:color/white"
+                android:gravity="center"
+                android:layout_marginBottom="8dp"/>
+
+			<!-- Center Map Button -->
+			<Button
+				android:id="@+id/centerToggleButton"
+				android:layout_width="48dp"
+				android:layout_height="48dp"
+				android:text="📍"
+				android:backgroundTint="#FF129DF5"
+				android:layout_marginBottom="8dp" />
+
+			<!-- Start Drive Button -->
+			<Button
+				android:id="@+id/startDriveButton"
+				android:layout_width="wrap_content"
+				android:layout_height="60dp"
+				android:text="Start Drive"
+				android:textSize="16sp"
+				android:textStyle="bold"
+				android:backgroundTint="#FF129DF5"
+				android:textColor="@android:color/white"
+				android:elevation="8dp"
+				android:gravity="center"
+				android:layout_marginBottom="8dp" />
+		</LinearLayout>
+
+	</RelativeLayout>
+
+	<!-- Drawer menu -->
+	<ListView
+        android:id="@+id/drawerMenu"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#FFFFFF"
+        android:dividerHeight="1dp"
+        android:choiceMode="singleChoice" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

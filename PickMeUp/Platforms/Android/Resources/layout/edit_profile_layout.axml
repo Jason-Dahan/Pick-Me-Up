@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+	<LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+		<!-- Profile Picture -->
+		<ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_profile_placeholder"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="8dp" />
+
+		<Button
+            android:id="@+id/changePhotoButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+			android:backgroundTint="#043554"
+			android:textColor="@android:color/white"
+            android:text="Change Photo" />
+
+		<!-- Full Name -->
+		<TextView
+            android:id="@+id/fullNameText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp" />
+
+		<!-- Rating and Strikes -->
+		<TextView
+            android:id="@+id/ratingText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+		<TextView
+            android:id="@+id/strikesText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" />
+
+		<!-- Driver's License -->
+		<Button
+            android:id="@+id/uploadLicenseButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Driver's License"
+            android:layout_marginTop="16dp" />
+
+		<!-- Vehicles Section -->
+		<TextView
+            android:text="Your Vehicles"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+		<ListView
+            android:id="@+id/vehiclesList"
+            android:layout_width="match_parent"
+            android:layout_height="200dp" />
+
+		<Button
+            android:id="@+id/addVehicleButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+			android:backgroundTint="#043554"
+			android:textColor="@android:color/white"
+            android:text="Add Vehicle" />
+	</LinearLayout>
+</ScrollView>

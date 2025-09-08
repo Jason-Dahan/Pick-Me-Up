@@ -1,0 +1,6 @@
+@PickMeUp.Backend_HostAddress = http://10.0.2.2:5157
+
+GET {{PickMeUp.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

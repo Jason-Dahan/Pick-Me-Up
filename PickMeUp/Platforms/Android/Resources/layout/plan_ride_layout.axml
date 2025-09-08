@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/planRideLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+	<!-- Origin -->
+	<AutoCompleteTextView
+        android:id="@+id/originInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter origin"
+        android:inputType="text"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text" />
+
+	<!-- Destination -->
+	<AutoCompleteTextView
+        android:id="@+id/destinationInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter destination"
+        android:inputType="text"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_below="@id/originInput"
+        android:layout_marginTop="12dp" />
+
+	<!-- Date -->
+	<Button
+        android:id="@+id/dateButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:textSize="18sp"
+		android:backgroundTint="#043554"
+        android:text="Select Date"
+        android:layout_below="@id/destinationInput"
+        android:layout_marginTop="18dp" />
+
+	<!-- Time -->
+	<Button
+        android:id="@+id/timeButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:textSize="18sp"
+		android:backgroundTint="#043554"
+        android:text="Select Time"
+        android:layout_below="@id/dateButton"
+        android:layout_marginTop="18dp" />
+
+	<!-- Search -->
+	<Button
+        android:id="@+id/searchButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:textSize="18sp"
+		android:backgroundTint="#043554"
+        android:text="Search Drives"
+        android:layout_below="@id/timeButton"
+        android:layout_marginTop="18dp" />
+
+	<!-- Results RecyclerView -->
+	<androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/resultsRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/searchButton"
+        android:layout_marginTop="16dp"
+        android:overScrollMode="never" />
+
+</RelativeLayout>
